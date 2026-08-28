@@ -1,0 +1,11 @@
+accelerate
+bitsandbytes
+datasets
+huggingface_hub
+matplotlib
+peft
+sentencepiece
+tensorboard
+torch
+transformers
+trl

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+skills/
+
+# Large local artifacts
+models/
+outputs/
+logs/
+*.zip
+
+# Hugging Face caches and partial downloads
+.cache/
+*.incomplete
+
+# Secrets
+.env
+*.token

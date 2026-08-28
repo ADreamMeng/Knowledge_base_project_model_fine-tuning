@@ -1,0 +1,1 @@
+{"id":"example-1","messages":[{"role":"system","content":"只能依据检索资料回答；资料不足时说明无法确认。"},{"role":"user","content":"问题：项目默认使用哪种微调方式？\n\n检索资料：\n[S1] 项目使用 4-bit NF4 QLoRA 微调。"},{"role":"assistant","content":"项目默认使用 4-bit NF4 QLoRA 微调。[S1]"}]}
